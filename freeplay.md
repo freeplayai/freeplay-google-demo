@@ -38,7 +38,7 @@ Install the Freeplay ADK library
 
 ```pip install freeplay-python-adk```
 
-Freeplay will automatically capture OTel logs from your ADK application when initialize observability. 
+Freeplay will automatically capture OTel logs from your ADK application when you initialize observability. 
 
 ```
 from freeplay_python_adk.client import FreeplayADK

@@ -1,4 +1,8 @@
-This is the Freeplay version of the ADK Full stack research agent. It is based on Freeplay prompt templates, and uses the freeplay-adk-python library. To run it, add a .env file in this directory, and run `make dev`
+This is the Freeplay version of the ADK Full stack research agent. It is based on Freeplay prompt templates, and uses the freeplay-adk-python library.
+
+**Prerequisites:** This agent requires prompt templates to be configured in Freeplay. See the [Freeplay Setup Guide](freeplay.md#required-setup-create-prompt-templates) for instructions on creating the required prompt templates.
+
+To run the agent, add a `.env` file in this directory with the following variables, then run `make dev`:
 
 ```
 GOOGLE_CLOUD_PROJECT=xxx
@@ -8,7 +12,7 @@ FREEPLAY_API_URL=xxx
 TAVILY_API_KEY=xxx
 ```
 
-# Gemini Fullstack Agent Development Kit (ADK) Quickstart
+# Gemini Fullstack Agent Development Kit (ADK)  Quickstart
 
 The **Gemini Fullstack Agent Development Kit (ADK) Quickstart** is a production-ready blueprint for building a sophisticated, fullstack research agent with Gemini. It's built to demonstrate how the ADK helps structure complex agentic workflows, build modular agents, and incorporate critical Human-in-the-Loop (HITL) steps.
 
